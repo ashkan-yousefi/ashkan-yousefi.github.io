@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <meta name="description" content="Ashkan Yousefi is a data analyst and industrial engineering graduate student working across machine learning, statistics, and operations research.">
+  <meta property="og:title" content="Ashkan Yousefi | Data Analyst">
+  <meta property="og:description" content="Selected work in data analysis, machine learning, and operations research.">
+  <meta property="og:type" content="website">
+  <title>Ashkan Yousefi | Data Analyst</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/portrait.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to selected work</a>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Ashkan Yousefi, home">ay<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work" data-nav="work">Work</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#documents" data-nav="documents">Résumé</a>
+    </nav>
+    <a class="header-cta" href="#contact" data-nav="contact">Get in touch</a>
+  </header>
+
+  <main>
+    <section class="intro" id="home" aria-labelledby="hero-title">
+      <div class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-outer"></div>
+          <div class="orbit orbit-inner"></div>
+          <div class="orbit-axis"></div>
+          <img class="hero-portrait" src="assets/portrait.webp" alt="" width="1111" height="1416" fetchpriority="high">
+          <div class="orbit-dot"></div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow hero-label"><span></span> ASHKAN YOUSEFI</p>
+          <h1 id="hero-title">Data with<br><em>direction.</em></h1>
+          <p class="hero-subtitle">Data Analyst &amp; Industrial Engineer</p>
+          <p class="hero-summary">I use data to ask better questions about how systems work and how they could work better.</p>
+          <a class="button button-primary" href="#work">Explore my work</a>
+        </div>
+        <div class="hero-bottom">
+          <a class="scroll-cue" href="#work"><span class="scroll-icon" aria-hidden="true"></span> Scroll to explore</a>
+          <p>Data analysis <span></span> Machine learning <span></span> Operations research</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="section-shell work-header">
+        <p class="eyebrow">SELECTED WORK</p>
+        <div>
+          <h2 id="work-title">Research in <em>practice.</em></h2>
+          <p>Four research projects on detecting faults, assessing risk, and making decisions under competing constraints.</p>
+        </div>
+      </div>
+
+      <div class="section-shell work-layout">
+        <div class="project-visual">
+          <div class="visual-frame" aria-hidden="true">
+            <div class="project-image visual-image art-battery" data-art="battery"></div>
+            <div class="project-image visual-image art-heart" data-art="heart"></div>
+            <div class="project-image visual-image art-transport" data-art="transport"></div>
+            <div class="project-image visual-image art-routing" data-art="routing"></div>
+            <div class="visual-overlay"></div>
+            <span class="frame-corner corner-top"></span>
+            <span class="frame-corner corner-bottom"></span>
+            <div class="visual-caption"><span class="eyebrow" id="visual-field">ENERGY SYSTEMS</span><strong id="visual-title">Battery fault detection</strong></div>
+          </div>
+          <nav class="project-nav" aria-label="Jump to a project">
+            <a href="#battery" data-project-link="battery">Batteries</a>
+            <a href="#heart" data-project-link="heart">Heart failure</a>
+            <a href="#transport" data-project-link="transport">Transport</a>
+            <a href="#routing" data-project-link="routing" aria-label="Vehicle routing">
+              <span class="project-nav-full">Vehicle routing</span>
+              <span class="project-nav-short">Routing</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="project-list">
+          <article class="project" id="battery" data-field="ENERGY SYSTEMS" data-title="Battery fault detection">
+            <div class="project-image mobile-image art-battery" aria-hidden="true"></div>
+            <p class="eyebrow">ENERGY SYSTEMS</p>
+            <h3>Fault Detection in Lithium-Ion Batteries Using Machine Learning</h3>
+            <p>How can data help identify signs of a battery fault?</p>
+            <p class="project-focus">Explores machine learning as a way to recognize battery faults and study their relationship to the reliability of energy systems.</p>
+            <ul class="tags" aria-label="Research topics"><li>Machine learning</li><li>Fault detection</li></ul>
+          </article>
+          <article class="project" id="heart" data-field="HEALTHCARE ANALYTICS" data-title="Heart failure risk prediction">
+            <div class="project-image mobile-image art-heart" aria-hidden="true"></div>
+            <p class="eyebrow">HEALTHCARE ANALYTICS</p>
+            <h3>Data-Driven Fuzzy Expert System for Heart Failure Mortality Risk Prediction</h3>
+            <p>How can a fuzzy expert system represent uncertainty when estimating mortality risk?</p>
+            <p class="project-focus">Examines how data-driven analysis and fuzzy reasoning can work together in a risk-prediction framework.</p>
+            <ul class="tags" aria-label="Research topics"><li>Fuzzy expert systems</li><li>Risk prediction</li></ul>
+          </article>
+          <article class="project" id="transport" data-field="TRANSPORTATION RISK" data-title="Hazardous materials transport">
+            <div class="project-image mobile-image art-transport" aria-hidden="true"></div>
+            <p class="eyebrow">TRANSPORTATION RISK</p>
+            <h3>Risk Management Framework for Hazardous Material Transportation Using Machine Learning and Digital Twin</h3>
+            <p>How could a digital model of a transport system help assess risk?</p>
+            <p class="project-focus">Explores a framework that combines machine learning with a digital representation of the transport system to support risk management.</p>
+            <ul class="tags" aria-label="Research topics"><li>Machine learning</li><li>Digital twins</li><li>Risk management</li></ul>
+          </article>
+          <article class="project" id="routing" data-field="OPERATIONS RESEARCH" data-title="Quality-driven vehicle routing">
+            <div class="project-image mobile-image art-routing" aria-hidden="true"></div>
+            <p class="eyebrow">OPERATIONS RESEARCH</p>
+            <h3>Multi-Criteria Decision-Making Framework for Quality-Driven Vehicle Routing</h3>
+            <p>How should a routing plan account for quality alongside other decision criteria?</p>
+            <p class="project-focus">Examines how multiple criteria can inform vehicle routing decisions when the quality of the outcome matters.</p>
+            <ul class="tags" aria-label="Research topics"><li>Multi-criteria decision-making</li><li>Vehicle routing</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="section-shell">
+        <div class="about-panel">
+          <div class="about-heading">
+            <p class="eyebrow">ABOUT ME</p>
+            <h2 id="about-title">I’m Ashkan <em>Yousefi.</em></h2>
+          </div>
+          <div class="about-copy">
+            <p>I’m pursuing an M.Sc. in Industrial Engineering, specializing in Data Analysis at the University of Tehran. I’m interested in how statistics, machine learning, and operations research can help people make better decisions.</p>
+            <p>My work on digital products has given me practice applying analysis to real questions. Teaching probability and statistics has taught me how to explain why an answer makes sense.</p>
+            <a class="about-link" href="#documents">View my résumé</a>
+          </div>
+          <div class="about-skills" aria-labelledby="about-skills-title">
+            <h3 class="eyebrow" id="about-skills-title">CORE SKILLS</h3>
+            <div class="about-skills-grid">
+              <div>
+                <h4>Data &amp; analysis</h4>
+                <ul class="tags"><li>Python</li><li>SQL</li><li>Pandas</li><li>NumPy</li></ul>
+              </div>
+              <div>
+                <h4>Business intelligence</h4>
+                <ul class="tags"><li>Power BI</li></ul>
+              </div>
+              <div>
+                <h4>Modeling &amp; decisions</h4>
+                <ul class="tags"><li>Statistical analysis</li><li>Predictive modeling</li><li>Decision analysis</li></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="background section-shell" aria-label="Experience and education">
+      <div>
+        <p class="eyebrow">EXPERIENCE</p>
+        <h2>Work &amp; <em>teaching.</em></h2>
+        <ol class="timeline">
+          <li>
+            <div class="timeline-meta">
+              <div class="timeline-org">
+                <span class="org-marks"><img class="nexiino-mark" src="assets/nexiino-mark.svg" width="32" height="32" loading="lazy" alt=""></span>
+                <span>Nexiino AI</span>
+              </div>
+              <span>2026–Present</span>
+            </div>
+            <h3>AI &amp; Digital Solutions Intern</h3>
+            <p>Contribute to website and application development and analyze website performance using Python, WordPress, and Google Search Console.</p>
+          </li>
+          <li>
+            <div class="timeline-meta">
+              <div class="timeline-org">
+                <span class="org-marks">
+                  <img src="assets/university-of-tehran.webp" width="32" height="32" loading="lazy" alt="">
+                  <img src="assets/kharazmi-university.webp" width="32" height="32" loading="lazy" alt="">
+                </span>
+                <span>University of Tehran &amp; Kharazmi University</span>
+              </div>
+            </div>
+            <h3>Teaching Assistant</h3>
+            <p>Supported courses in probability, statistics, operations research, statistical quality control, and decision-making.</p>
+          </li>
+          <li>
+            <div class="timeline-meta">
+              <div class="timeline-org">
+                <span class="org-marks"><img src="assets/kharazmi-university.webp" width="32" height="32" loading="lazy" alt=""></span>
+                <span>Kharazmi University</span>
+              </div>
+              <span>2024–2025</span>
+            </div>
+            <h3>Lead Consultant, Industrial Engineering Students’ Scientific Association</h3>
+            <p>Coordinated 12 online courses, 10 webinars, and academic programs that reached more than 900 participants.</p>
+          </li>
+        </ol>
+      </div>
+      <div>
+        <p class="eyebrow">EDUCATION</p>
+        <h2>Academic <em>background.</em></h2>
+        <ol class="timeline">
+          <li>
+            <div class="timeline-meta">
+              <div class="timeline-org">
+                <span class="org-marks"><img src="assets/university-of-tehran.webp" width="32" height="32" loading="lazy" alt=""></span>
+                <span>University of Tehran</span>
+              </div>
+              <span>2025–Present</span>
+            </div>
+            <h3>M.Sc. Industrial Engineering</h3>
+            <p>Data Analysis specialization. GPA 4.0/4.0.</p>
+          </li>
+          <li>
+            <div class="timeline-meta">
+              <div class="timeline-org">
+                <span class="org-marks"><img src="assets/kharazmi-university.webp" width="32" height="32" loading="lazy" alt=""></span>
+                <span>Kharazmi University</span>
+              </div>
+              <span>2021–2025</span>
+            </div>
+            <h3>B.Sc. Industrial Engineering</h3>
+            <p>GPA 3.89/4.0. Ranked second in my major.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="documents section-shell" id="documents" aria-labelledby="documents-title">
+      <p class="eyebrow">DOCUMENTS</p>
+      <h2 id="documents-title">Résumé &amp; <em>academic CV.</em></h2>
+      <div class="document-grid">
+        <article class="document">
+          <span class="document-icon" aria-hidden="true">PDF</span>
+          <div><h3>Data Analyst Résumé</h3><p>Professional experience, technical skills, and selected projects.</p></div>
+          <a class="button" href="assets/Ashkan-Yousefi-Resume.pdf" download>Download résumé</a>
+        </article>
+        <article class="document">
+          <span class="document-icon" aria-hidden="true">PDF</span>
+          <div><h3>Academic CV</h3><p>Education, teaching, coursework, and academic activities.</p></div>
+          <a class="button" href="assets/Ashkan-Yousefi-Academic-CV.pdf" download>Download academic CV</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-shell">
+        <p class="eyebrow">CONTACT</p>
+        <h2 id="contact-title">Let’s <em>talk.</em></h2>
+        <p>Have an analytics project, a research question, or a role you’d like to discuss?</p>
+        <div class="contact-email"><a id="email-link" href="mailto:ashkanyousefi82@gmail.com">ashkanyousefi82@gmail.com</a><button type="button" class="button" id="copy-email">Copy email</button><span class="sr-only" aria-live="polite" id="copy-status"></span></div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/ashkan-yousefi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/ashkanyousefi82" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <footer><span>© <span id="year">2026</span> Ashkan Yousefi</span><a href="#home">Back to top</a></footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
